@@ -1,0 +1,112 @@
+# =========================
+# Build / Output
+# =========================
+bin/
+obj/
+out/
+
+# =========================
+# User-specific files
+# =========================
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# =========================
+# Visual Studio
+# =========================
+.vs/
+*.vsconfig
+
+# =========================
+# Rider / VS Code
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# NuGet
+# =========================
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Ignore NuGet packages folder if using PackageReference
+# (recommended to NOT commit packages)
+**/packages/*
+
+# =========================
+# ASP.NET Core
+# =========================
+wwwroot/lib/
+wwwroot/dist/
+
+# =========================
+# Secrets
+# =========================
+appsettings.Development.json
+secrets.json
+
+# =========================
+# Publish
+# =========================
+publish/
+*.publishsettings
+
+# =========================
+# Entity Framework
+# =========================
+*.db
+*.sqlite
+
+# =========================
+# Resharper
+# =========================
+_ReSharper*/
+*.DotSettings.user
+
+# =========================
+# Test Results
+# =========================
+TestResults/
+*.trx
+
+# =========================
+# Coverage
+# =========================
+coverage/
+*.coverage
+*.coveragexml
+
+# =========================
+# Azure / Cloud
+# =========================
+.azure/
+*.azurePubxml
+
+# =========================
+# Docker
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
